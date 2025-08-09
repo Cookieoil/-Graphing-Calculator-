@@ -1,0 +1,9 @@
+[
+  {
+		"name": "Laser Gun",
+		"damage": 3,
+		"description": "shoot wave laser that penetrate anything",
+		"color": "Color8(236, 100, 75, 1)"
+	}
+	,
+]

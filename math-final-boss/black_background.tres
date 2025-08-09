@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bajk1p2bf5k1j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5veu4"]
+bg_color = Color(0, 0, 0, 1)
+
+[resource]
+Button/colors/font_color = Color(1, 1, 1, 1)
+Button/styles/normal = SubResource("StyleBoxFlat_5veu4")
